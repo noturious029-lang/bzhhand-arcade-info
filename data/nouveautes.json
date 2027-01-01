@@ -1,12 +1,6 @@
 {
   "annonces": [
     {
-      "date": "2027-01-01",
-      "type": "Correction",
-      "titre": "Test",
-      "texte": "Je test"
-    },
-    {
       "date": "2026-12-31",
       "type": "Nouveau",
       "titre": "Fautes, coup franc et jet de 7 mètres",
