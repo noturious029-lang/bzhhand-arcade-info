@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BzhHand-Arcade · handball arcade en ligne en 3D</title>
+<meta name="description" content="BzhHand-Arcade : jeu de handball arcade en 3D, à jouer dans ton navigateur. Matchs à 6 contre 6, duels tireur contre gardien.">
+<meta name="theme-color" content="#0a1322">
+<meta property="og:title" content="BzhHand-Arcade · handball arcade en ligne en 3D">
+<meta property="og:description" content="BzhHand-Arcade : jeu de handball arcade en 3D, à jouer dans ton navigateur. Matchs à 6 contre 6, duels tireur contre gardien.">
+<meta property="og:image" content="img/logo.jpg">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="haut">
+  <a class="marque" href="index.html"><img src="img/logo-petit.jpg" alt="" width="40" height="40"><span>BzhHand-Arcade</span></a>
+  <nav><a href="index.html" class="actif">Accueil</a><a href="nouveautes.html">Nouveautés</a><a href="jouer.html">Comment jouer</a><a href="contact.html">Contact</a></nav>
+</header>
+<main>
+
+<section class="hero">
+  <img class="hero-img" src="img/animation.gif" alt="Logo BZH Hand Arcade animé" width="640" height="360">
+  <h1>Le handball arcade, en 3D, dans ton navigateur</h1>
+  <p class="slogan">Construis · Collectionne · Affronte</p>
+  <p class="lead">Des matchs rapides à 6 contre 6, de vrais joueurs 3D animés, des duels tireur contre gardien. Aucun téléchargement : ça se joue sur ton téléphone.</p>
+  <div class="boutons">
+    <a class="btn btn-or" href="https://bzhhand-arcade.fr/test3d/">Jouer maintenant</a>
+    <a class="btn" href="nouveautes.html">Voir les nouveautés</a>
+  </div>
+  <p class="etat">Version de test : le jeu évolue régulièrement.</p>
+</section>
+
+<section class="bloc">
+  <h2>Ce que tu trouves déjà</h2>
+  <div class="grille">
+    <article class="carte"><h3>Matchs 6 contre 6</h3><p>5 joueurs de champ et 1 gardien par équipe, équipes féminines ou masculines au choix.</p></article>
+    <article class="carte"><h3>Tu pilotes tout</h3><p>Joystick pour courir, bouton pour passer, tir en glissant le doigt pour viser une zone du but.</p></article>
+    <article class="carte"><h3>Le duel tireur contre gardien</h3><p>Les buts et les arrêts dépendent des stats des joueurs, avec une part de hasard comme en vrai.</p></article>
+    <article class="carte"><h3>Défense jouable</h3><p>Interceptions, contres, changement de joueur, fautes, coups francs et jets de 7 m.</p></article>
+  </div>
+</section>
+
+<section class="bloc">
+  <h2>Ce qui arrive</h2>
+  <ul class="liste">
+    <li>Cartes de joueurs à collectionner et à faire évoluer</li>
+    <li>Matchs complets avec chrono, mi-temps et feuille de match</li>
+    <li>Sanctions : avertissements, 2 minutes, cartons</li>
+    <li>Rediffusion des buts</li>
+  </ul>
+</section>
+
+<section class="bloc">
+  <div class="entete-bloc"><h2>Dernières nouveautés</h2><a href="nouveautes.html">Tout voir</a></div>
+  <div id="dernieres" class="annonces"><p class="chargement">Chargement…</p></div>
+</section>
+
+</main>
+<footer class="bas">
+  <p>BzhHand-Arcade · jeu de handball arcade en ligne · joueurs et équipes fictifs</p>
+  <p class="petit">Projet indépendant en développement. Aucune licence officielle.</p>
+</footer>
+<script src="site.js"></script>
+<script>afficherAnnonces("dernieres", 3);</script>
+</body>
+</html>

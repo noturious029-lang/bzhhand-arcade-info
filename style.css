@@ -1,0 +1,55 @@
+:root { --fond:#070e1b; --fond2:#0e1a2e; --carte:#12223a; --bord:#1f3a5c; --texte:#e8eef7; --doux:#9fb2cc; --vert:#2ee59d; --or:#f2c14e; --bleu:#3aa0ff; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin:0; background:radial-gradient(1200px 600px at 50% -200px,#12305a 0%,var(--fond) 60%); color:var(--texte);
+  font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; min-height:100vh; display:flex; flex-direction:column; }
+a { color:var(--vert); }
+main { width:100%; max-width:960px; margin:0 auto; padding:0 16px 40px; flex:1; }
+.haut { position:sticky; top:0; z-index:10; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 16px;
+  padding:10px 16px; background:rgba(7,14,27,.92); backdrop-filter:blur(8px); border-bottom:1px solid var(--bord); }
+.marque { display:flex; align-items:center; gap:10px; color:var(--texte); text-decoration:none; font-weight:800; letter-spacing:.3px; }
+.marque img { border-radius:10px; }
+nav { display:flex; flex-wrap:wrap; gap:4px; }
+nav a { color:var(--doux); text-decoration:none; padding:6px 10px; border-radius:8px; font-weight:600; font-size:15px; }
+nav a.actif, nav a:hover { color:var(--texte); background:var(--carte); }
+h1 { font-size:clamp(26px,6vw,40px); line-height:1.15; margin:24px 0 10px; }
+h2 { font-size:22px; margin:28px 0 12px; }
+h3 { font-size:17px; margin:0 0 6px; }
+.lead { color:var(--doux); font-size:17px; }
+.hero { text-align:center; padding:24px 0 8px; }
+.hero-img { width:100%; max-width:560px; height:auto; border-radius:16px; box-shadow:0 10px 40px rgba(0,0,0,.5); }
+.slogan { color:var(--or); font-weight:800; letter-spacing:2px; text-transform:uppercase; margin:6px 0 0; font-size:14px; }
+.boutons { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin:18px 0; }
+.btn { display:inline-block; border:1px solid var(--bord); background:var(--carte); color:var(--texte); padding:12px 20px; border-radius:12px;
+  text-decoration:none; font-weight:700; font-size:16px; cursor:pointer; font-family:inherit; }
+.btn-or { background:linear-gradient(180deg,#ffd872,#e0a42a); color:#1b1300; border-color:#ffd872; }
+.btn-sobre { font-size:14px; padding:8px 14px; color:var(--doux); }
+.etat { color:var(--doux); font-size:14px; margin:0; }
+.grille { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+.carte { background:var(--carte); border:1px solid var(--bord); border-radius:14px; padding:16px; }
+.carte p { margin:0; color:var(--doux); }
+.carte p + p { margin-top:8px; }
+.liste { padding-left:20px; color:var(--doux); }
+.liste li { margin:6px 0; }
+.liste strong { color:var(--texte); }
+.entete-bloc { display:flex; justify-content:space-between; align-items:baseline; }
+.annonces { display:flex; flex-direction:column; gap:12px; }
+.annonce { background:var(--carte); border:1px solid var(--bord); border-left:4px solid var(--vert); border-radius:14px; padding:14px 16px; }
+.annonce .meta { display:flex; gap:10px; align-items:center; color:var(--doux); font-size:13px; margin-bottom:4px; }
+.annonce h3 { margin:0 0 4px; font-size:18px; }
+.annonce p { margin:6px 0 0; color:var(--texte); }
+.badge { font-size:12px; font-weight:800; padding:2px 8px; border-radius:999px; background:var(--vert); color:#04251a; text-transform:uppercase; }
+.badge.Amélioration { background:var(--bleu); color:#031a33; }
+.badge.Correction { background:var(--or); color:#2a1e00; }
+.badge.Info { background:#8aa0bd; color:#0c1626; }
+.chargement, .petit { color:var(--doux); font-size:14px; }
+.bas { text-align:center; padding:20px 16px 28px; border-top:1px solid var(--bord); color:var(--doux); font-size:14px; }
+.bas p { margin:2px 0; }
+.admin label { display:block; margin:12px 0; font-weight:600; }
+.admin input, .admin select, .admin textarea { display:block; width:100%; margin-top:6px; padding:12px; border-radius:10px;
+  border:1px solid var(--bord); background:var(--fond2); color:var(--texte); font:inherit; }
+.admin .btn { margin-top:8px; }
+.msg { min-height:1.4em; margin:10px 0 0; font-weight:600; }
+.msg.ok { color:var(--vert); } .msg.ko { color:#ff7a7a; }
+.ligne-admin { display:flex; gap:10px; align-items:flex-start; justify-content:space-between; }
+.ligne-admin .btn { margin:0; padding:6px 12px; font-size:14px; flex:none; border-color:#7a2b2b; color:#ffb3b3; }

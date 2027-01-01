@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Administration · BzhHand-Arcade</title>
+<meta name="description" content="Administration du site.">
+<meta name="theme-color" content="#0a1322">
+<meta property="og:title" content="Administration · BzhHand-Arcade">
+<meta property="og:description" content="Administration du site.">
+<meta property="og:image" content="img/logo.jpg">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<header class="haut">
+  <a class="marque" href="index.html"><img src="img/logo-petit.jpg" alt="" width="40" height="40"><span>BzhHand-Arcade</span></a>
+  <nav><a href="index.html">Accueil</a><a href="nouveautes.html">Nouveautés</a><a href="jouer.html">Comment jouer</a><a href="contact.html">Contact</a></nav>
+</header>
+<main>
+
+<section class="bloc admin">
+  <h1>Administration</h1>
+  <p class="lead">Ajoute ou retire une annonce. Elle apparaît sur le site environ une minute après la publication.</p>
+
+  <div id="zone-cle" class="carte">
+    <h3>Ta clé GitHub</h3>
+    <p class="petit">Colle-la une seule fois. Elle reste sur ce téléphone, jamais sur le site.</p>
+    <input id="cle" type="password" placeholder="Clé GitHub (github_pat_…)" autocomplete="off">
+    <button id="btn-cle" class="btn btn-or">Enregistrer la clé</button>
+  </div>
+
+  <div id="zone-edition" hidden>
+    <div class="carte">
+      <h3>Nouvelle annonce</h3>
+      <label>Type
+        <select id="type"><option>Nouveau</option><option>Amélioration</option><option>Correction</option><option>Info</option></select>
+      </label>
+      <label>Titre
+        <input id="titre" type="text" maxlength="90" placeholder="Ex. Nouveau : jet de 7 mètres">
+      </label>
+      <label>Texte
+        <textarea id="texte" rows="5" placeholder="Explique simplement ce qui change."></textarea>
+      </label>
+      <button id="btn-pub" class="btn btn-or">Publier</button>
+      <p id="msg" class="msg" role="status"></p>
+    </div>
+
+    <h3>Annonces publiées</h3>
+    <div id="admin-liste"><p class="chargement">Chargement…</p></div>
+    <p><button id="btn-oubli" class="btn btn-sobre">Oublier ma clé sur ce téléphone</button></p>
+  </div>
+</section>
+
+</main>
+<footer class="bas">
+  <p>BzhHand-Arcade · jeu de handball arcade en ligne · joueurs et équipes fictifs</p>
+  <p class="petit">Projet indépendant en développement. Aucune licence officielle.</p>
+</footer>
+<script src="admin.js"></script>
+</body>
+</html>

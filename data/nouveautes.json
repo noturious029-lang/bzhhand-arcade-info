@@ -1,0 +1,16 @@
+{
+  "annonces": [
+    {
+      "date": "2026-12-31",
+      "type": "Nouveau",
+      "titre": "Fautes, coup franc et jet de 7 mètres",
+      "texte": "Un défenseur brouillon ou fatigué peut maintenant commettre une faute. Loin du but c'est un coup franc, près du but c'est un jet de 7 mètres.\nAu jet de 7 m, le tireur est seul face au gardien. Quand tu défends, glisse sur PLONGER pour choisir le plongeon de ton gardien, ou laisse-le décider seul avec le réglage « Gardien 7 m »."
+    },
+    {
+      "date": "2026-12-28",
+      "type": "Nouveau",
+      "titre": "Tous les défenseurs tentent le contre",
+      "texte": "À chaque tir, les défenseurs placés devant le tireur sautent pour contrer, dans les deux équipes. Quand l'adversaire tire, ton bouton devient CONTRE : saute au bon moment pour bloquer la balle."
+    }
+  ]
+}
